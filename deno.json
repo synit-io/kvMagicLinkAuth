@@ -16,8 +16,8 @@
   },
   "imports": {
     "@std/assert": "jsr:@std/assert@^1.0.19",
-    "nodemailer": "npm:nodemailer@^10.6.2",
-    "playwright": "npm:playwright@^1.65.1"
+    "nodemailer": "npm:nodemailer@^10.6.4",
+    "playwright": "npm:playwright@^1.65.2"
   },
   "fmt": {
     "semiColons": true,
