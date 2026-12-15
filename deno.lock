@@ -3,9 +3,9 @@
   "specifiers": {
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/internal@^1.0.12": "1.0.12",
-    "npm:nodemailer@^10.6.4": "10.6.4",
-    "npm:playwright@^1.63.0": "1.65.2",
-    "npm:playwright@^1.65.2": "1.65.2"
+    "npm:nodemailer@^10.6.7": "10.6.7",
+    "npm:playwright@^1.63.0": "1.66.0",
+    "npm:playwright@^1.66.0": "1.66.0"
   },
   "jsr": {
     "@std/assert@1.0.19": {
@@ -19,15 +19,15 @@
     }
   },
   "npm": {
-    "nodemailer@10.6.4": {
-      "integrity": "sha512-uyC6SAynzDI8ANWhtOHb0crABGYgcCGXDLaavYYIH/NqL8upzRfAL/SW8LXPPx93JVFAqKMV6TFTPTc1HfRvxQ=="
+    "nodemailer@10.6.7": {
+      "integrity": "sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ=="
     },
-    "playwright-core@1.65.2": {
-      "integrity": "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==",
+    "playwright-core@1.66.0": {
+      "integrity": "sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==",
       "bin": true
     },
-    "playwright@1.65.2": {
-      "integrity": "sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==",
+    "playwright@1.66.0": {
+      "integrity": "sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==",
       "dependencies": [
         "playwright-core"
       ],
@@ -37,8 +37,8 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/assert@^1.0.19",
-      "npm:nodemailer@^10.6.4",
-      "npm:playwright@^1.65.2"
+      "npm:nodemailer@^10.6.7",
+      "npm:playwright@^1.66.0"
     ]
   }
 }
